@@ -12,7 +12,6 @@
 
 # IDE and editor files
 .idea/
-.vscode/
 *.swp
 *.swo
 *~
@@ -25,10 +24,10 @@ dist/
 build/
 
 # Environment files
-.env
-.env.local
 .env.*.local
 
 # OS specific
 Thumbs.db
 .DS_Store
+config.bat
+node_modules
