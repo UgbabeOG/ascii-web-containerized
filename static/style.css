@@ -1,0 +1,17 @@
+body {
+    font-family: sans-serif;
+    margin: 40px;
+    background: #f9f9f9;
+}
+.pre {
+    background: #222;
+    color: #0f0;
+    padding: 15px;
+    overflow-x: auto;
+    font-family: monospace;
+    border-radius: 5px;
+}
+.error {
+    color: red;
+    font-weight: bold;
+}

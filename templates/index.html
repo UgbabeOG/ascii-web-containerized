@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="../static/style.css">
+    <title>ASCII-Art Generator</title>
+</head>
+
+
+<body>
+<h1>ASCII-Art Generator</h1>
+<form action="/ascii-art" method="POST">
+    <label for= "text" >enter text</label>
+    <input type="text" name="text" id="text" required value="{{.InputText}}">
+    <label for="banner">choose banner</label>
+    <select name="banner" id="banner">
+        <option value="standard" {{if eq .BannerStyle "standard"}}selected{{end}}>standard</option>
+        <option value="shadow" {{if eq .BannerStyle "shadow"}}selected{{end}}>shadow</option>
+        <option value="thinkertoy" {{if eq .BannerStyle "thinkertoy"}}selected{{end}}>thinkertoy</option>
+    </select>
+    <button type="submit">generate</button>
+    <button type="submit" formaction="/download" formmethod="POST">download</button>
+</form>
+{{if .ErrorMsg}}
+<p>{{.ErrorMsg}}</p>
+{{end}}
+
+{{if .ASCIIart}}
+<pre class="pre">{{.ASCIIart}}</pre>
+{{end}}
+</body>
+</html>
